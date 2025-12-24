@@ -1,68 +1,64 @@
-# Chez Ghizlane - Salon de Beauté
+# Chez Ghizlane - Beauty Salon
 
-Site web moderne pour le salon de beauté Chez Ghizlane, situé à Kénitra, Maroc.
+Chez Ghizlane is a modern, responsive website built for a beauty salon in Kenitra, Morocco. It features an elegant Moroccan-inspired design using Django 5.1.3, Bootstrap 4, Django Crispy Forms, Django Compressor, and Pillow for image handling.
 
-## Technologies Utilisées
+Key functionalities include online booking, photo gallery, contact form, Google Maps integration, and customer testimonials—all with a fully French interface. The site structure covers Home, Services, Gallery, About, Contact, and Booking pages.
+
+## Technologies Used
 
 - Django 5.1.3
 - Bootstrap 4
 - Django Crispy Forms
 - Django Compressor
-- Pillow (pour la gestion des images)
+- Pillow (image handling)
 
 ## Installation
 
-1. Cloner le repository
+1. **Clone the repository**
 ```bash
 git clone [repository-url]
 cd chez_ghizlane
 ```
 
-2. Créer un environnement virtuel
+2. **Create a virtual environment**
 ```bash
 python -m venv venv
-source venv/bin/activate  # Sur Linux/Mac
-# ou
-.\venv\Scripts\activate  # Sur Windows
+source venv/bin/activate  # On Linux/Mac
+# or
+.\venv\Scripts\activate  # On Windows
 ```
 
-3. Installer les dépendances
+3. **Install dependencies**
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Appliquer les migrations
+4. **Apply migrations**
 ```bash
 python manage.py migrate
 ```
 
-5. Lancer le serveur de développement
+5. **Run the development server**
 ```bash
 python manage.py runserver
 ```
 
-## Fonctionnalités
+## Features
 
-- Design élégant inspiré du style marocain
-- Réservation en ligne
-- Galerie de photos
-- Formulaire de contact
-- Interface entièrement en français
-- Design responsive
-- Intégration Google Maps
-- Section témoignages clients
+- Elegant design inspired by Moroccan style
+- Online booking system
+- Photo gallery
+- Contact form
+- Fully French interface
+- Responsive design
+- Google Maps integration
+- Customer testimonials section
 
-## Structure du Site
+## Site Structure
 
-- Accueil
+- Home
 - Services
-- Galerie
-- À Propos
+- Gallery
+- About
 - Contact
-- Réservation
-
-## Contact
-
-Pour plus d'informations, contactez-nous :
-- Téléphone : 0648-862490
-- Adresse : Résidence Hiba B, 1411 Lot La, Rue du Vallon, Kénitra 14070
+- Booking
